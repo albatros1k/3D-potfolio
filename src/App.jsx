@@ -1,6 +1,6 @@
 import { BrowserRouter } from 'react-router-dom';
 
-import { Navbar } from './components/Navbar';
+import { About, Contact, Experience, Feedbacks, Hero, Navbar, StarsCanvas, Tech } from './components';
 
 const App = () => {
   return (
@@ -8,6 +8,15 @@ const App = () => {
       <div className='relative z-0 bg-primary'>
         <div className='bg-hero-pattern bg-cover bg-no-repeat bg-center'>
           <Navbar />
+          <Hero />
+        </div>
+        <About />
+        <Experience />
+        <Tech />
+        <Feedbacks />
+        <div className='relative z-0'>
+          <Contact />
+          <StarsCanvas />
         </div>
       </div>
     </BrowserRouter>
