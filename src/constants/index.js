@@ -10,19 +10,17 @@ import {
   reactjs,
   redux,
   tailwind,
-  nodejs,
-  mongodb,
   git,
   figma,
-  docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
-  carrent,
-  jobit,
-  tripguide,
-  threejs,
+  valk,
+  merlin,
+  odysea,
+  nodejs,
+  styled,
+  web3,
+  odyseaPage,
+  merlinPage,
+  vdealPage,
 } from '../assets';
 
 export const navLinks = [
@@ -42,19 +40,19 @@ export const navLinks = [
 
 const services = [
   {
-    title: 'Web Developer',
+    title: 'Front End Developer',
     icon: web,
   },
   {
-    title: 'React Native Developer',
+    title: 'User Interface Specialist',
     icon: mobile,
   },
   {
-    title: 'Backend Developer',
+    title: 'Client-Side Developer',
     icon: backend,
   },
   {
-    title: 'Content Creator',
+    title: 'User Interface Specialist',
     icon: creator,
   },
 ];
@@ -93,13 +91,14 @@ const technologies = [
     icon: nodejs,
   },
   {
-    name: 'MongoDB',
-    icon: mongodb,
+    name: 'Web 3',
+    icon: web3,
   },
   {
-    name: 'Three JS',
-    icon: threejs,
+    name: 'Styled JS',
+    icon: styled,
   },
+
   {
     name: 'git',
     icon: git,
@@ -108,154 +107,134 @@ const technologies = [
     name: 'figma',
     icon: figma,
   },
-  {
-    name: 'docker',
-    icon: docker,
-  },
 ];
 
 const experiences = [
   {
     title: 'React.js Developer',
-    company_name: 'Starbucks',
-    icon: starbucks,
+    company_name: 'Valk',
+    icon: valk,
     iconBg: '#383E56',
-    date: 'March 2020 - April 2021',
+    date: 'Jan 2021 - Jan 2022',
     points: [
-      'Developing and maintaining web applications using React.js and other related technologies.',
-      'Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.',
-      'Implementing responsive design and ensuring cross-browser compatibility.',
-      'Participating in code reviews and providing constructive feedback to other developers.',
+      'Building and maintaining web applications using React.js and Redux and other related technologies ',
+      'Collaborating with cross-functional teams, including designers, product managers, and fellow developers, to deliver high-quality products.',
+      'Implementing responsive design principles and ensuring cross-browser compatibility.',
+      'Participating in code reviews and offering constructive feedback to enhance team collaboration.',
+      'Utilizing modern development tools and best practices for efficient and scalable code.',
+      'Integrating RESTful APIs and handling data to create dynamic user interfaces.',
+      'Optimizing web performance and addressing security considerations.',
+      'Debugging and troubleshooting issues to ensure smooth user experiences.',
+      'Staying updated on the latest front-end technologies and industry trends.',
     ],
   },
   {
-    title: 'React Native Developer',
-    company_name: 'Tesla',
-    icon: tesla,
+    title: 'Front End Developer',
+    company_name: 'Merlin',
+    icon: merlin,
     iconBg: '#E6DEDD',
-    date: 'Jan 2021 - Feb 2022',
+    date: 'Jan 2022 - Present',
     points: [
-      'Developing and maintaining web applications using React.js and other related technologies.',
-      'Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.',
-      'Implementing responsive design and ensuring cross-browser compatibility.',
-      'Participating in code reviews and providing constructive feedback to other developers.',
+      'Building and maintaining web applications using React.js and Redux.',
+      'Collaborating with cross-functional teams, including designers, product managers, and fellow developers, to deliver high-quality products.',
+      'Implementing responsive design principles and ensuring cross-browser compatibility.',
+      'Utilizing modern development tools and best practices for efficient and scalable code.',
+      'Integrating RESTful APIs and GraphQL for dynamic user interfaces.',
+      'Optimizing web performance and addressing security considerations.',
+      'Debugging and troubleshooting issues to ensure smooth user experiences.',
+      'Staying updated on the latest front-end technologies and industry trends.',
+      'Applying TypeScript for static typing and improved code maintainability.',
+      'Implementing (FSD) architecture for end-to-end solutions.',
+      'Exploring decentralized applications with Web3 and Ethers.js for blockchain integration.',
+      'Utilizing Redux Toolkit for state management and enhanced developer experience.',
     ],
   },
   {
-    title: 'Web Developer',
-    company_name: 'Shopify',
-    icon: shopify,
+    title: 'Front End Developer',
+    company_name: 'Odysea',
+    icon: odysea,
     iconBg: '#383E56',
-    date: 'Jan 2022 - Jan 2023',
+    date: 'June 2023 - Present',
     points: [
-      'Developing and maintaining web applications using React.js and other related technologies.',
-      'Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.',
-      'Implementing responsive design and ensuring cross-browser compatibility.',
-      'Participating in code reviews and providing constructive feedback to other developers.',
+      'Architecting and developing responsive web applications with React.js and Redux.',
+      'Collaborating seamlessly within cross-functional teams, aligning with designers, product managers, and developers for project excellence.',
+      'Ensuring optimal user experiences through the implementation of responsive design principles and cross-browser compatibility.',
+      'Contributing to a culture of code excellence through active participation in code reviews and constructive feedback.',
+      'Leveraging the latest development tools and adhering to best practices for crafting efficient and scalable code.',
+      'Integrating RESTful APIs and GraphQL to seamlessly manage and present dynamic data within user interfaces.',
+      'Prioritizing web performance optimization and addressing security considerations for robust applications.',
+      'Diligently debugging and troubleshooting to guarantee a smooth and error-free user experience.',
+      'Applying TypeScript to enhance code maintainability and ensure a reliable codebase.',
+      'Implementing (FSD) architecture to deliver comprehensive end-to-end solutions.',
+      'Exploring innovative possibilities, including decentralized applications with Web3 and Ethers.js for blockchain integration.',
     ],
-  },
-  {
-    title: 'Full stack Developer',
-    company_name: 'Meta',
-    icon: meta,
-    iconBg: '#E6DEDD',
-    date: 'Jan 2023 - Present',
-    points: [
-      'Developing and maintaining web applications using React.js and other related technologies.',
-      'Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.',
-      'Implementing responsive design and ensuring cross-browser compatibility.',
-      'Participating in code reviews and providing constructive feedback to other developers.',
-    ],
-  },
-];
-
-const testimonials = [
-  {
-    testimonial: 'I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.',
-    name: 'Sara Lee',
-    designation: 'CFO',
-    company: 'Acme Co',
-    image: 'https://randomuser.me/api/portraits/women/4.jpg',
-  },
-  {
-    testimonial: "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: 'Chris Brown',
-    designation: 'COO',
-    company: 'DEF Corp',
-    image: 'https://randomuser.me/api/portraits/men/5.jpg',
-  },
-  {
-    testimonial: "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: 'Lisa Wang',
-    designation: 'CTO',
-    company: '456 Enterprises',
-    image: 'https://randomuser.me/api/portraits/women/6.jpg',
   },
 ];
 
 const projects = [
   {
-    name: 'Car Rent',
+    name: 'V-Deal',
     description:
-      'Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.',
+      'V-Deal is a platform for seamless issuance and trading of unlisted real and infrastructure assets. We are building a global network of asset managers, brokers and financial institutions.',
     tags: [
       {
         name: 'react',
         color: 'blue-text-gradient',
       },
       {
-        name: 'mongodb',
+        name: 'redux',
         color: 'green-text-gradient',
       },
       {
-        name: 'tailwind',
+        name: 'styled-components',
         color: 'pink-text-gradient',
       },
     ],
-    image: carrent,
-    source_code_link: 'https://github.com/',
+    image: vdealPage,
+    source_code_link: 'https://valkpro.dealroom-app.com',
   },
   {
-    name: 'Job IT',
-    description:
-      'Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.',
+    name: 'Merlin',
+    description: `Merlin provides with unique on-chain portfolio analytics to level up your DeFi game.
+Profitable trading, investing & DeFi decisions start with Merlin, VALK’s Smart DeFi Portfolio Tracker.`,
     tags: [
       {
         name: 'react',
         color: 'blue-text-gradient',
       },
       {
-        name: 'restapi',
+        name: 'web3',
         color: 'green-text-gradient',
       },
       {
-        name: 'scss',
+        name: 'ethers',
         color: 'pink-text-gradient',
       },
     ],
-    image: jobit,
-    source_code_link: 'https://github.com/',
+    image: merlinPage,
+    source_code_link: 'https://mymerlin.io/website/',
   },
   {
-    name: 'Trip Guide',
-    description: 'A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.',
+    name: 'Odysea',
+    description:
+      'Odysea introduces a user-friendly, on-chain asset management solution designed to provide seamless access to digital assets and DeFi through a unified and intuitive application.',
     tags: [
       {
-        name: 'nextjs',
+        name: 'react',
+        color: 'pink-text-gradient',
+      },
+      {
+        name: 'web3',
         color: 'blue-text-gradient',
       },
       {
-        name: 'supabase',
+        name: 'ethers',
         color: 'green-text-gradient',
       },
-      {
-        name: 'css',
-        color: 'pink-text-gradient',
-      },
     ],
-    image: tripguide,
-    source_code_link: 'https://github.com/',
+    image: odyseaPage,
+    source_code_link: 'https://odysea.finance/',
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export { services, technologies, experiences, projects };
