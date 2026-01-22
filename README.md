@@ -1,93 +1,218 @@
-# 3D-portfolio
+# 3D Portfolio
 
+A stunning, interactive 3D portfolio website built with React, Three.js, and Framer Motion. Features immersive 3D models, smooth animations, and a modern UI showcasing professional experience and projects.
 
+![Portfolio Preview](public/logo.svg)
 
-## Getting started
+## ✨ Features
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+- **Interactive 3D Models** - Rendered desktop PC and planet models using Three.js and React Three Fiber
+- **Smooth Animations** - Powered by Framer Motion for fluid transitions and micro-interactions
+- **Responsive Design** - Fully optimized for desktop, tablet, and mobile devices using Tailwind CSS
+- **Contact Form** - Integrated email functionality using EmailJS
+- **Dynamic Timeline** - Visual experience timeline with company details and role descriptions
+- **Project Showcase** - Gallery of portfolio projects with tags and live links
+- **Tech Stack Display** - Interactive technology sphere showcasing skills
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## 🛠️ Tech Stack
 
-## Add your files
+### Core
+- **React 18.2** - UI library
+- **Vite 5.0** - Build tool and dev server
+- **React Router DOM 6.21** - Client-side routing
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
+### 3D Graphics
+- **Three.js 0.160** - 3D graphics library
+- **@react-three/fiber 8.15** - React renderer for Three.js
+- **@react-three/drei 9.92** - Helper components for React Three Fiber
+- **maath 0.10** - Math utilities for 3D animations
+
+### Animation & UI
+- **Framer Motion 10.16** - Animation library
+- **Tailwind CSS 3.4** - Utility-first CSS framework
+- **react-tilt 1.0** - Tilt effect for cards
+- **react-vertical-timeline-component 3.6** - Timeline component
+
+### Utilities
+- **@emailjs/browser 3.11** - Email service integration
+
+## 📂 Project Structure
 
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/albert_em/3d-portfolio.git
-git branch -M main
-git push -uf origin main
+3D-portfolio/
+├── public/
+│   ├── desktop_pc/          # 3D model files for desktop computer
+│   ├── planet/               # 3D model files for planet
+│   └── logo.svg
+├── src/
+│   ├── assets/               # Images and icons
+│   │   ├── tech/            # Technology logos
+│   │   ├── company/         # Company logos
+│   │   └── projects/        # Project screenshots
+│   ├── components/
+│   │   ├── canvas/          # 3D canvas components
+│   │   │   ├── Ball.jsx     # Animated tech balls
+│   │   │   ├── Computers.jsx # Desktop PC model
+│   │   │   ├── Earth.jsx    # Planet model
+│   │   │   └── Stars.jsx    # Starfield background
+│   │   ├── About.jsx        # About section
+│   │   ├── Contact.jsx      # Contact form
+│   │   ├── Experience.jsx   # Work experience timeline
+│   │   ├── Hero.jsx         # Hero section
+│   │   ├── Navbar.jsx       # Navigation bar
+│   │   ├── Tech.jsx         # Technology showcase
+│   │   └── Works.jsx        # Projects showcase
+│   ├── constants/
+│   │   └── index.js         # Portfolio data (experience, projects, etc.)
+│   ├── hoc/
+│   │   └── SectionWrapper.jsx # Higher-order component for sections
+│   ├── utils/
+│   │   └── motion.js        # Animation variants
+│   ├── App.jsx              # Main app component
+│   ├── main.jsx             # Entry point
+│   └── styles.js            # Shared styles
+├── index.html
+├── package.json
+├── tailwind.config.js
+└── vite.config.js
 ```
 
-## Integrate with your tools
+## 🚀 Getting Started
 
-- [ ] [Set up project integrations](https://gitlab.com/albert_em/3d-portfolio/-/settings/integrations)
+### Prerequisites
 
-## Collaborate with your team
+- Node.js 16+ and npm/yarn/pnpm
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
+### Installation
 
-## Test and Deploy
+1. Clone the repository
+```bash
+git clone https://gitlab.com/albert_em/3d-portfolio.git
+cd 3d-portfolio
+```
 
-Use the built-in continuous integration in GitLab.
+2. Install dependencies
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+3. Set up environment variables (for EmailJS)
 
-***
+Create a `.env` file in the root directory:
+```env
+VITE_EMAILJS_SERVICE_ID=your_service_id
+VITE_EMAILJS_TEMPLATE_ID=your_template_id
+VITE_EMAILJS_PUBLIC_KEY=your_public_key
+```
 
-# Editing this README
+Get your EmailJS credentials from [EmailJS Dashboard](https://www.emailjs.com/)
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+4. Start the development server
+```bash
+npm run dev
+```
 
-## Suggestions for a good README
+The app will be available at `http://localhost:5173`
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+## 📜 Available Scripts
 
-## Name
-Choose a self-explaining name for your project.
+- `npm run dev` - Start development server with hot reload
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build locally
+- `npm run lint` - Run ESLint to check code quality
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+## 🎨 Customization
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+### Update Portfolio Content
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+Edit the data in `src/constants/index.js` to customize:
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+- **Navigation Links** - Update `navLinks` array
+- **Services** - Modify `services` array
+- **Technologies** - Add/remove tech stack items in `technologies`
+- **Experience** - Update work history in `experiences`
+- **Projects** - Showcase your projects in `projects` array
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+### Styling
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+- **Colors** - Modify `tailwind.config.js` for theme colors
+- **Styles** - Update `src/styles.js` for consistent styling patterns
+- **Animations** - Customize motion variants in `src/utils/motion.js`
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+### 3D Models
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+Replace models in the `public/` directory with your own GLTF files. Update the paths in the respective canvas components.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+## 📱 Sections Overview
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+1. **Hero** - Animated introduction with 3D desktop model
+2. **About** - Overview of skills and services offered
+3. **Experience** - Interactive timeline of work history
+4. **Tech Stack** - 3D animated spheres displaying technologies
+5. **Projects** - Portfolio of work with descriptions and links
+6. **Contact** - Email contact form with validation
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+## 🌐 Deployment
 
-## License
-For open source projects, say how it is licensed.
+### Build for Production
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+```bash
+npm run build
+```
+
+The optimized build will be in the `dist/` directory.
+
+### Deploy to Services
+
+**Vercel**
+```bash
+vercel --prod
+```
+
+**Netlify**
+```bash
+netlify deploy --prod --dir=dist
+```
+
+**GitLab Pages**
+- Update `.gitlab-ci.yml` if needed
+- Push to GitLab and CI/CD will handle deployment
+
+## 🐛 Known Issues
+
+- 3D models may take time to load on slower connections
+- Some animations may be laggy on older mobile devices
+
+## 🔮 Future Enhancements
+
+- [ ] Add dark/light theme toggle
+- [ ] Implement blog section
+- [ ] Add more interactive 3D elements
+- [ ] Optimize 3D model loading with progressive enhancement
+- [ ] Add unit and integration tests
+- [ ] Implement i18n for multi-language support
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 👤 Author
+
+**Albert**
+- Frontend Developer specializing in React and Web3
+- Portfolio: [Live Demo](https://your-portfolio-url.com)
+- GitLab: [@albert_em](https://gitlab.com/albert_em)
+
+## 🙏 Acknowledgments
+
+- 3D Models from [Sketchfab](https://sketchfab.com/)
+- Design inspiration from modern portfolio trends
+- Built with love using React and Three.js
+
+---
+
+⭐ Star this repo if you find it helpful!
